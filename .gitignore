@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Generated data
+backend/data/processed/
+*.index
+*.faiss
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
